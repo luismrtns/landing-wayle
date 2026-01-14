@@ -1,0 +1,40 @@
+<svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 64 64"
+            class="w-64 h-64 text-purple-500"
+            style="--accent: #facc15"
+            fill="none"
+          >
+            <defs>
+              <style>
+                .shell {
+                  stroke: #fff;
+                }
+                .hex {
+                  stroke: var(--accent, #facc15);
+                }
+              </style>
+            </defs>
+
+            <ellipse
+              cx="32"
+              cy="24"
+              rx="18"
+              ry="12"
+              class="shell"
+              stroke-width="2"
+            />
+
+            <circle cx="12" cy="24" r="4" class="shell" stroke-width="2" />
+
+            <polygon
+              points="32,16 36,18 36,22 32,24 28,22 28,18"
+              class="hex"
+              stroke-width="1.5"
+            />
+            <polygon
+              points="40,20 44,22 44,26 40,28 36,26 36,22"
+              class="hex"
+              stroke-width="1.5"
+            />
+          </svg>

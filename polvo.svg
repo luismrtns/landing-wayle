@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <style>
+      .core { stroke: var(--accent, #fff); }
+      .data { stroke: var(--accent, #facc15); }
+    </style>
+  </defs>
+
+  <!-- Core -->
+  <circle cx="32" cy="24" r="10" class="core" stroke-width="2"/>
+
+  <!-- Data tentacles -->
+  <path d="M20 34 C10 40, 10 54, 16 60" class="data" stroke-width="2"/>
+  <path d="M28 36 C24 44, 24 58, 28 62" class="data" stroke-width="2"/>
+  <path d="M36 36 C40 44, 40 58, 36 62" class="data" stroke-width="2"/>
+  <path d="M44 34 C54 40, 54 54, 48 60" class="data" stroke-width="2"/>
+
+  <!-- Nodes -->
+  <circle cx="16" cy="60" r="2" fill="var(--accent, #facc15)"/>
+  <circle cx="28" cy="62" r="2" fill="var(--accent, #facc15)"/>
+  <circle cx="36" cy="62" r="2" fill="var(--accent, #facc15)"/>
+  <circle cx="48" cy="60" r="2" fill="var(--accent, #facc15)"/>
+</svg>

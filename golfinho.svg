@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 32" fill="none">
+  <defs>
+    <style>
+      .body { stroke: #fff }
+      .signal { stroke: var(--accent, #facc15); }
+    </style>
+  </defs>
+
+  <!-- Espelhamento -->
+  <g transform="translate(64, 0) scale(-1, 1)">
+
+    <!-- Dolphin body -->
+    <path
+      d="M4 20
+         C12 8, 28 6, 40 14
+         C46 18, 52 18, 60 14
+         C54 22, 44 26, 34 24
+         C24 22, 14 22, 4 20 Z"
+      class="body"
+      stroke-width="2"
+    />
+
+    <!-- Fin -->
+    <path
+      d="M28 10 L30 4 L34 10"
+      class="signal"
+      stroke-width="2"
+    />
+
+    <!-- Data waves (echolocation) -->
+    <path
+      d="M46 8 C52 12, 52 20, 46 24"
+      class="signal"
+      stroke-width="2"
+    />
+    <path
+      d="M50 6 C58 12, 58 20, 50 26"
+      class="signal"
+      stroke-width="1.5"
+    />
+
+  </g>
+</svg>

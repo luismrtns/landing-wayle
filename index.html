@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./dist/output.css" rel="stylesheet" />
+    <link
+      href="https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Landing Sea</title>
+  </head>
+  <body class="bg-[#0a0119] text-white font-mono">
+    <header class="w-full p-4 px-6">
+      <div class="flex items-center justify-between">
+
+        <div class="text-2xl flex items-center gap-2 text-[#F2E205]">
+          <i class="bx bx-ship text-3xl"></i>
+          <span class="hidden md:flex">Wayle Tech</span>
+        </div>
+
+        <button
+          id="menu-btn"
+          class="md:hidden text-3xl text-[#F2E205] focus:outline-none"
+        >
+          <i class="bx bx-menu"></i>
+        </button>
+
+        <nav class="hidden md:flex items-center gap-6">
+          <a
+            class="transition-all duration-200 hover:tracking-widest hover:text-[#F2E205]"
+            href="#services"
+          >
+            <i class="bx bx-categories"></i> Serviços
+          </a>
+          <a
+            class="transition-all duration-200 hover:tracking-widest hover:text-[#F2E205]"
+            href="#plans"
+          >
+            <i class="bx bx-price-tag"></i> Planos
+          </a>
+          <a
+            class="transition-all duration-200 hover:tracking-widest hover:text-[#F2E205]"
+            href="#questions"
+          >
+            <i class="bx bx-water"></i> Perguntas Frequentes
+          </a>
+        </nav>
+      </div>
+
+      <nav
+        id="mobile-menu"
+        class="flex flex-col gap-4 mt-4 bg-black/40 backdrop-blur-md border border-white/10 p-6 md:hidden"
+      >
+        <a href="#services" class="hover:text-[#F2E205] transition">
+          <i class="bx bx-categories"></i> Serviços
+        </a>
+        <a href="#plans" class="hover:text-[#F2E205] transition">
+          <i class="bx bx-price-tag"></i> Planos
+        </a>
+        <a href="#questions" class="hover:text-[#F2E205] transition">
+          <i class="bx bx-water"></i> Perguntas Frequentes
+        </a>
+      </nav>
+</header>
+
+    <!-- hero section -->
+    <section class="relative overflow-hidden min-h-screen bg-[#0a0119]">
+      <div class="flex items-center justify-center absolute inset-0">
+        <img
+          class="opacity-20 min-h-screen w-full object-cover"
+          src="https://images.pexels.com/photos/17960018/pexels-photo-17960018/free-photo-of-mar-oceano-sombrio-escuro.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+          alt=""
+        />
+      </div>
+
+      <!-- CONTEÚDO -->
+      <div class="flex gap-2 p-6 text-left items-center h-screen justify-center">
+        <div class="flex flex-col gap-5">
+          <h1 class="text-5xl font-bold text-[#a36dfa]">
+            Conexão e segurança que vão além dos oceanos!
+          </h1>
+          <p class="text-lg text-gray-300 max-w-xl">
+            Os melhores softwares e soluções tecnológicas para o seu negócio.
+          </p>
+          <div>
+            <a
+              href="#"
+              class="hover:tracking-widest flex items-center w-fit gap-1 border border-transparent hover:border-gray-400 relative px-4 py-2 bg-[#F2E205] text-[#0a0119] backdrop-blur-md transition-all duration-200 hover:bg-white/10 hover:text-[#F2e205]"
+            >
+              <i class="bx bx-anchor"></i>Saiba mais
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- serviços -->
+    <main id="services" class="flex flex-col gap-8 justify-center items-center p-12">
+      <h1 class="text-4xl font-bold text-white">O que <span class="text-transparent bg-clip-text bg-linear-to-r from-amber-200 to-[#F2E205]">oferecemos?</span></h1>
+
+      <div class="flex flex-col md:flex-row items-stretch justify-center gap-6">
+        <!-- tubarao -->
+        <div class="group relative w-full sm:w-72 bg-black/30 p-6 flex flex-col">
+          <div
+            class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"
+          ></div>
+
+          <div class="relative flex flex-col items-start h-full">
+            <img
+              src="tubarao.svg"
+              class="w-14 h-14 translate-y-4 filter grayscale group-hover:grayscale-0 transition-all duration-300"
+              alt=""
+            />
+            <h3
+              class="text-2xl font-bold text-transparent bg-clip-text bg-linear-to-r from-amber-200 to-[#F2E205] mt-2"
+            >
+              Mako Engine
+            </h3>
+
+            <div
+              class="my-3 h-px w-12 bg-gray-700 group-hover:w-full group-hover:bg-[#F2E205] transition-all duration-500"
+            ></div>
+
+            <p class="text-gray-400">
+              Corte as águas da lentidão. Uma arquitetura de software desenhada
+              para ser rápida e letal contra o atraso, entregando resultados
+              instantâneos com um rastro de pura eficiência.
+            </p>
+          </div>
+        </div>
+        <!-- polvo -->
+        <div class="group relative w-full sm:w-72 bg-black/30 p-6 flex flex-col">
+          <div
+            class="absolute top-0 left-0 h-8 w-8 border-t-2 border-l-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"
+          ></div>
+
+          <div class="relative flex flex-col items-start h-full">
+            <img
+              class="h-14 w-14 -translate-y-3.5 transition-all duration-300 filter grayscale group-hover:grayscale-0"
+              src="polvo.svg"
+              alt=""
+            />
+            <h2
+              class="text-2xl font-bold text-transparent bg-amber-300 bg-clip-text bg-linear-to-r from-amber-200 to-[#F2E205]"
+            >
+              OctoCore
+            </h2>
+
+            <div
+              class="h-px my-3 w-12 bg-gray-700 transition-all duration-500 group-hover:w-full group-hover:bg-[#F2E205]"
+            ></div>
+
+            <p class="text-gray-400">
+              Como braços que chegam a todos os cantos do seu sistema, nossa IA
+              gerencia multitarefas complexas e organiza seu oceano de dados com
+              fluidez e controle total.
+            </p>
+          </div>
+        </div>
+        <!-- tartaruga -->
+        <div class="group relative w-full sm:w-72 bg-black/30 p-6 flex flex-col">
+          <div
+            class="absolute top-0 left-0 h-8 w-8 border-t-2 border-l-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"
+          ></div>
+
+          <div class="relative flex flex-col items-start h-full">
+            <img
+              class="h-14 w-14 translate-y-1 transition-all duration-300 filter grayscale group-hover:grayscale-0"
+              src="tartaruga.svg"
+              alt=""
+            />
+            <h2
+              class="text-2xl font-bold text-transparent bg-amber-300 bg-clip-text bg-linear-to-r from-amber-200 to-[#F2E205]"
+            >
+              ShellGuard
+            </h2>
+
+            <div
+              class="h-px my-3 w-12 bg-gray-700 transition-all duration-500 group-hover:w-full group-hover:bg-[#F2E205]"
+            ></div>
+
+            <p class="text-gray-400">
+              Uma carapaça tecnológica indestrutível. Suporte a pressões
+              extremas e ataques constantes com um escudo reativo que mantém a
+              integridade do seu negócio segura, não importa a maré.
+            </p>
+          </div>
+        </div>
+
+        <!-- golfinho -->
+         <div class="group relative bg-black/30 w-full sm:w-72 p-6 flex flex-col">
+
+          <div class="absolute w-8 h-8 top-0 left-0 border-t-2 border-l-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"></div>
+          <div class="absolute w-8 h-8 bottom-0 right-0 border-b-2 border-r-2 border-amber-500/30 transition-all duration-300 group-hover:border-[#F2E205] group-hover:w-full group-hover:h-full"></div>
+
+          <div>
+            <img class="h-14 w-14 translate-y-1 transition-all duration-300 filter grayscale group-hover:grayscale-0" src="golfinho.svg" alt="">
+
+            <h2 class="text-2xl font-bold text-transparent bg-[#f2e205] bg-clip-text bg-linear-to-r from-amber-200 to-[#F2E205]">Dolphin Insight</h2>
+            <div class="my-4 w-12 h-px bg-gray-700 transition-all duration-500 group-hover:w-full group-hover:bg-[#F2E205]"></div>
+            <p class="text-gray-400">Análise inteligente de dados marítimos, geração de insights em tempo real e apoio à tomada de decisão estratégica.</p>
+          </div>
+         </div>
+      </div>
+    </main>
+
+    <!-- empresas -->
+    <section class="relative py-26 h-screen overflow-hidden">
+
+      <style>
+        @keyframes glowPulse {
+          0%, 100% {
+            transform: scale(1);
+            opacity: 0.5;
+          }
+          50% {
+            transform: scale(1.15);
+            opacity: 0.85;
+          }
+        }
+
+        .animate-glow {
+          animation: glowPulse 4s ease-in-out infinite;
+        }
+      </style>
+
+      <div class="absolute inset-0 flex items-center justify-center">
+        <div class="animate-glow w-125 h-125 rounded-full bg-[#4200ad]/40 blur-[120px]"></div>
+
+        <div class="animate-glow absolute w-100 h-100 rounded-full bg-[#F2E205]/30 blur-[100px] translate-x-40 translate-y-20"></div>
+      </div>
+
+      <div class="absolute inset-0 flex items-center justify-center">
+        <div class="animate-glow w-125 h-125 rounded-full bg-[#8441f1]/40 blur-[120px]"></div>
+        <div class="animate-glow w-75 h-75 rounded-full bg-[#F2E205]/20 blur-[100px] translate-x-40 translate-y-20"></div>
+      </div>
+
+      <style>
+        @keyframes ondas {
+          0%, 100%{
+            transform: translateY(0);
+          }
+          50%{
+            transform: translateY(-20px);
+          }
+        }
+        .animate-float{
+          animation: ondas 3s ease-in-out infinite;
+        }
+        .delay-1000{animation-delay: 1s;}
+        .delay-2000{animation-delay: 2s;}
+        .delay-3000{animation-delay: 3s;}
+      </style>
+
+      <div class="relative max-w-6xl mx-auto px-6 py-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-16 animate-float group delay-2000">
+          Quem <span class="text-[#F2E205]">navega</span> conosco
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-16">
+          <!-- google -->
+          <div class="animate-float group flex items-center justify-center">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+              fill="currentColor" viewBox="0 0 24 24" >
+              <path d="M20.283 10.356h-8.327v3.451h4.792c-.446 2.193-2.313 3.453-4.792 3.453a5.27 5.27 0 0 1-5.279-5.28 5.27 5.27 0 0 1 5.279-5.279c1.259 0 2.397.447 3.29 1.178l2.6-2.599c-1.584-1.381-3.615-2.233-5.89-2.233a8.91 8.91 0 0 0-8.934 8.934 8.907 8.907 0 0 0 8.934 8.934c4.467 0 8.529-3.249 8.529-8.934 0-.528-.081-1.097-.202-1.625"></path>
+            </svg>
+          </div>
+
+          <!-- microsoft -->
+          <div class="animate-float delay-1000 group flex items-center justify-center ">
+            <svg xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+              fill="currentColor" viewBox="0 0 24 24" transform="scale(1,-1) ">
+              <path d="M11.55 21H3v-8.55h8.55zM21 21h-8.55v-8.55H21zm-9.45-9.45H3V3h8.55zm9.45 0h-8.55V3H21z"></path>
+            </svg>
+          </div>
+
+          <!-- amazon -->
+          <div class="animate-float delay-2000 group flex items-center justify-center ">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <path d="M2.027 17.023q.09-.147.289-.02c3.035 1.76 6.338 2.645 9.906 2.645 2.381 0 4.73-.447 7.051-1.332l.262-.117c.115-.051.195-.084.244-.109.189-.074.326-.037.438.109.102.143.076.279-.1.4-.213.158-.5.342-.84.545q-1.557.927-3.492 1.441a14.8 14.8 0 0 1-3.77.508q-2.834 0-5.369-.99a14.9 14.9 0 0 1-4.531-2.797q-.125-.092-.125-.184.002-.058.041-.109zm5.479-5.189q0-1.258.619-2.152c.414-.592.977-1.041 1.703-1.346.666-.281 1.465-.48 2.43-.602q.49-.056 1.6-.145v-.31c0-.773-.084-1.299-.248-1.564-.252-.359-.65-.541-1.203-.541h-.15c-.4.039-.746.162-1.039.383a1.5 1.5 0 0 0-.564.916c-.049.25-.172.387-.361.426l-2.105-.264c-.209-.051-.311-.15-.311-.326 0-.037.006-.074.018-.123q.313-1.618 1.52-2.404c.814-.514 1.752-.814 2.828-.875h.451c1.379 0 2.469.361 3.244 1.076.115.123.227.25.34.398.1.139.188.264.234.377.063.111.127.275.164.475.051.213.088.352.113.426.023.086.051.25.064.514.006.262.016.41.016.461v4.406c0 .314.049.602.137.865.088.26.174.451.262.563l.428.561a.6.6 0 0 1 .111.303q0 .153-.148.26c-1.002.877-1.553 1.352-1.639 1.428q-.206.169-.525.039a5 5 0 0 1-.439-.414l-.258-.291c-.051-.063-.141-.174-.266-.352l-.25-.363c-.676.74-1.338 1.205-2.002 1.393-.414.125-.914.188-1.529.188-.926 0-1.701-.285-2.303-.863-.598-.576-.9-1.389-.9-2.453l-.043-.063zm3.131-.367q-.001.71.355 1.139c.236.285.563.428.965.428q.052-.001.16-.018c.078-.012.111-.02.141-.02.512-.133.902-.461 1.189-.982a2.6 2.6 0 0 0 .299-.758c.076-.268.1-.494.111-.666.016-.166.016-.453.016-.84v-.451q-1.056 0-1.604.148c-1.063.303-1.604.977-1.604 2.029l-.029-.016zm7.646 5.865c.025-.051.063-.092.109-.143.301-.201.596-.342.877-.416a6.6 6.6 0 0 1 1.344-.201q.177-.014.346.025c.539.051.873.141.977.273.053.078.074.191.074.328v.125q0 .638-.348 1.502c-.348.864-.553 1.041-.963 1.402q-.091.074-.164.074c-.025 0-.051 0-.074-.01-.076-.037-.09-.1-.055-.201.451-1.051.672-1.787.672-2.201 0-.127-.025-.227-.074-.289-.119-.137-.457-.217-1.02-.217a9 9 0 0 0-.727.039q-.455.06-.834.115-.11-.001-.15-.037c-.025-.025-.031-.039-.018-.064 0-.014.006-.025.018-.053v-.049z"></path>
+            </svg>
+          </div>
+
+          <!-- spotify -->
+          <div class="animate-float delay-3000 group flex items-center justify-center  ">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <path d="M12.01 2.019c-5.495 0-9.991 4.496-9.991 9.991S6.515 22 12.01 22 22 17.504 22 12.01c0-5.495-4.446-9.991-9.99-9.991m4.595 14.436c-.199.299-.549.4-.85.201-2.349-1.45-5.296-1.75-8.793-.951-.348.102-.648-.148-.748-.449-.101-.35.149-.648.45-.749 3.795-.85 7.093-.499 9.69 1.1.35.149.4.548.251.848m1.2-2.747c-.251.349-.7.499-1.051.249-2.697-1.646-6.792-2.148-9.939-1.148-.398.101-.85-.1-.949-.498-.101-.402.1-.852.499-.952 3.646-1.098 8.143-.548 11.239 1.351.3.149.45.648.201.998m.099-2.799c-3.197-1.897-8.542-2.097-11.59-1.146a.94.94 0 0 1-1.148-.6.937.937 0 0 1 .599-1.151c3.547-1.049 9.392-.85 13.089 1.351.449.249.599.849.349 1.298-.25.35-.849.498-1.299.248"></path>
+            </svg>
+          </div>
+
+          <!-- uber -->
+          <div class="animate-float delay-1000 group flex items-center justify-center  ">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <path d="M21.66 10.34c-.27 0-.51.06-.71.18q-.3.18-.48.48v-.61h-.98v4.97h.98v-2.83c0-.39.1-.7.31-.93s.47-.34.8-.34h.41v-.92h-.34Zm-15.28 2.4c0 .27-.04.52-.13.74q-.12.33-.36.57c-.15.16-.33.28-.54.37-.2.09-.42.13-.66.13s-.46-.04-.67-.13c-.2-.08-.38-.21-.53-.37s-.27-.35-.35-.58a2.2 2.2 0 0 1-.13-.75V8.51H1.99v4.27c0 .4.07.77.2 1.1a2.45 2.45 0 0 0 1.37 1.38c.32.13.65.19 1.02.19s.69-.07 1-.2.58-.32.8-.56v.63h1.01V8.49H6.37v4.21Zm11.87-1.72c-.22-.23-.48-.41-.79-.54s-.64-.2-.99-.2-.7.07-1.01.2c-.31.14-.58.32-.81.56s-.41.51-.54.82-.2.64-.2.99c0 .37.07.71.2 1.03.14.32.32.59.56.82a2.66 2.66 0 0 0 1.88.75c.46 0 .86-.09 1.23-.28.36-.19.67-.45.92-.78l-.71-.53c-.36.49-.84.73-1.43.73a1.67 1.67 0 0 1-1.09-.41c-.15-.13-.27-.28-.37-.45s-.16-.36-.2-.56h4.05v-.32c0-.37-.06-.71-.19-1.03-.12-.32-.3-.59-.52-.82Zm-3.33 1.39c.09-.38.27-.69.55-.92s.6-.35.97-.35.69.12.97.35.46.54.54.92zm-2.13-1.38c-.23-.23-.51-.42-.83-.56s-.66-.2-1.02-.2-.68.07-.98.2-.56.31-.79.54V8.52h-.98v6.83h.98v-.62c.23.23.49.41.79.54s.63.2.98.2.71-.07 1.02-.2a2.64 2.64 0 0 0 1.39-1.38c.14-.31.2-.65.2-1.01s-.07-.7-.2-1.01-.32-.59-.56-.83Zm-.35 2.52c-.09.21-.21.39-.37.55-.15.16-.33.28-.54.37s-.43.14-.66.14-.46-.05-.67-.14a1.72 1.72 0 0 1-.92-.92c-.09-.21-.13-.43-.13-.67s.05-.47.14-.68.21-.39.37-.55.34-.28.55-.37.43-.13.66-.13.46.04.66.13.39.21.54.37.27.34.37.55c.09.21.14.44.14.68s-.05.46-.14.67"></path>
+            </svg>
+          </div>
+
+          <!-- dropbox -->
+          <div class="animate-float group flex items-center justify-center  ">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <path d="M7.004 3.5 2 6.689l5.004 3.186 5.002-3.186zm10.005 0-5.003 3.189 5.003 3.186 5.003-3.186zM2 13.062l5.004 3.187 5.002-3.187-5.002-3.187zm15.009-3.187-5.003 3.187 5.003 3.187 5.003-3.187zM7.004 17.311l5.002 3.189 5.003-3.189-5.003-3.186z"></path>
+            </svg>
+          </div>
+          
+          <!-- meta -->
+          <div class="animate-float group flex items-center justify-center ">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <path d="M20.26 7.8a4.82 4.82 0 0 0-3.93-2.44 3.9 3.9 0 0 0-2.54 1.09 10.6 10.6 0 0 0-1.52 1.71 11 11 0 0 0-1.63-1.72 4.4 4.4 0 0 0-2.88-1.08A5 5 0 0 0 3.7 8 11.5 11.5 0 0 0 2 14a7 7 0 0 0 .18 1.64A4.4 4.4 0 0 0 2.71 17a3.23 3.23 0 0 0 3 1.6c1.25 0 2.19-.56 3.3-2a26.4 26.4 0 0 0 2.21-3.6l.63-1.12c.06-.09.11-.18.16-.27l.15.25 1.79 3A14.8 14.8 0 0 0 16 17.63a3.38 3.38 0 0 0 2.55 1 3 3 0 0 0 2.54-1.23 2 2 0 0 0 .18-.28 4 4 0 0 0 .31-.63l.12-.35A6.5 6.5 0 0 0 22 15a9 9 0 0 0 0-1 11.15 11.15 0 0 0-1.74-6.2m-10.12 3.56c-.64 1-1.57 2.51-2.37 3.61-1 1.37-1.51 1.51-2.07 1.51a1.29 1.29 0 0 1-1.15-.66 3.3 3.3 0 0 1-.39-1.7A9.74 9.74 0 0 1 5.54 9a2.8 2.8 0 0 1 2.19-1.47A3 3 0 0 1 10 8.74a14 14 0 0 1 1 1.31zm8.42 5.12c-.48 0-.85-.19-1.38-.83A35 35 0 0 1 14.82 12l-.52-.86c-.36-.61-.71-1.16-1-1.65a3 3 0 0 1 .17-.27c.94-1.39 1.77-2.17 2.8-2.17a3.12 3.12 0 0 1 2.49 1.66 10.17 10.17 0 0 1 1.37 5.34c-.04 1.31-.34 2.43-1.57 2.43"></path>
+            </svg>
+          </div>
+
+          <!-- ibm -->
+          <div class="animate-float group delay-2000 flex items-center justify-center ">
+            <svg  xmlns="http://www.w3.org/2000/svg" width="54" height="54"  
+            fill="currentColor" viewBox="0 0 24 24" >
+            <path d="M2 8h3.89v.55H2zm8.67 0H6.44v.55h5.55S11.42 8 10.67 8m5.57 0h-3.16v.55h3.36zm5.73 0h-3.13l-.2.55h3.33zM2 9.06h3.89v.55H2zm10.44.01H6.45v.55h6.19s-.07-.42-.2-.55m4.18 0h-3.54v.54h3.72zm5.35 0h-3.53l-.18.54h3.71zM3.12 10.13h1.69v.55H3.12zm4.44 0h1.69v.55H7.56zm3.33.55h1.69s.11-.29.11-.55H10.9v.55Zm3.31 0h2.99l-.2-.55H14.2zm6.68-.55h-2.8l-.2.55h3zM3.12 11.19h1.69v.55H3.12zm4.44 0v.55h4.31s.36-.28.48-.55H7.57Zm11.64.55h1.68v-.55h-3.16l-.17.47-.17-.47H14.2v.55h1.69v-.3l.1.3h3.09l.12-.3zm-16.08.52h1.69v.55H3.12zm8.75 0H7.56v.55h4.78c-.11-.27-.48-.55-.48-.55Zm2.33 0h1.69v.55H14.2zm2.2.55h2.31l.19-.55h-2.71zm2.8-.55h1.69v.55H19.2zM3.12 13.32h1.69v.55H3.12zm4.44 0h1.69v.55H7.56zm3.33 0v.55h1.79c0-.26-.11-.55-.11-.55h-1.69Zm3.31 0h1.69v.55H14.2zm2.57.55h1.55l.2-.55h-1.95zm2.43-.55h1.69v.55H19.2zM2.03 14.39h3.89v.55H2.03zm4.41.55h5.99c.13-.13.2-.55.2-.55H6.44zm6.67-.55h2.77v.55h-2.77zm4.05.55h.79l.19-.55h-1.18zm2.04-.55H22v.55h-2.8zM2.03 15.45h3.89V16H2.03zm4.41.55h4.23c.75 0 1.32-.55 1.32-.55H6.44zm6.67-.55h2.77V16h-2.77zm4.43.55h.03l.2-.55h-.43zm1.66-.55H22V16h-2.8z"></path>
+            </svg>      
+          </div>
+        </div>
+    </section>
+
+      <!-- preços -->
+      <section id="plans" class="bg-transparent flex flex-col items-center justify-center text-left px-4 py-24">
+        <h1 class="text-4xl">Escolha seu nível de <span class="text-[#F2E205]">profundidade</span></h1>
+        <div class="flex flex-col my-8 text-xl">
+          <div class="group flex flex-col gap-8">
+            
+            <div class="relative flex flex-col gap-8 w-full max-w-3xl px-4">
+              
+              <!-- linha vertical -->
+              <div class="hidden md:block absolute left-[4.10rem] top-8 bottom-8 w-1 bg-linear-to-b from-blue-500 via-[#4200ad] to-[#F2E205] opacity-50"></div>
+              
+              <!-- plano lagoa -->
+              <div class="flex flex-col md:flex-row items-center justify-between gap-8 bg-blue-400/5 p-8 border border-blue-500 backdrop-blur-sm transition-transform hover:scale-[1.02]">
+                <div class="flex flex-col items-center text-center md:text-left md:flex-row gap-6">
+                  <div class="bg-blue-500/40 text-blue-300 p-2 h-10 w-10 rounded-full text-center">01</div>
+                  <div>
+                    <h2 class="text-blue-300">Plano lagoa</h2>
+                    <p class="text-sm text-gray-400">Para exploração costeira e pequenas empresas.</p>
+                  </div>
+                </div>
+                <div class="flex flex-col items-center gap-2 md:flex-row">
+                  <span class="text-sm font-bold">1º mês Grátis</span>
+                  <button class="cursor-pointer bg-transparent border border-blue-500 px-4 py-2 transition-all duration-200 hover:bg-blue-500/20">Assinar</button>
+                </div>
+              </div>
+
+              <!-- plano rio -->
+              <div class="flex flex-col md:flex-row items-center justify-between gap-8 bg-[#4200ad]/5 p-8 border border-[#4200ad] backdrop-blur-sm transition-transform hover:scale-[1.02]">
+                <div class="flex flex-col items-center text-center md:text-left md:flex-row gap-6">
+                  <div class="bg-[#4200ad] text-[#d6bdff] p-2 h-10 w-10 rounded-full text-center">02</div>
+                  <div>
+                    <h2 class="text-gray-300">Plano rio</h2>
+                    <p class="text-sm text-gray-400">Acesso completo ao Mako Engine e OctoCore.</p>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2 items-center md:flex-row">
+                  <span class="text-sm font-bold">R$119.99/mês</span>
+                  <button class="cursor-pointer bg-transparent border border-[#4200ad] px-4 py-2 transition-all duration-200 hover:bg-[#4200ad]/20">Assinar</button>
+                </div>
+              </div>
+
+              <!-- plano oceano-->
+               <div class="relative flex flex-col md:flex-row items-center justify-between gap-8 bg-[#F2E205]/5 p-8 border border-[#F2E205] backdrop-blur-sm transition-transform hover:scale-[1.02]">
+                <div class="absolute -top-4 md:-left-25 px-3 bg-[#F2E205]/20 flex items-center justify-center text-[#F2E205] rounded-full font-bold animate-pulse">Recomendado</div>
+                <div class="flex flex-col items-center text-center md:text-left md:flex-row gap-6">
+                  <div class="bg-[#F2E205] text-[#3f3b02] p-2 h-10 w-10 rounded-full text-center">03</div>
+                  <div>
+                    <h2 class="text-[#F2E205]">Plano oceano</h2>
+                    <p class="text-sm text-gray-400">Infraestrutura dedicada para operações críticas.</p>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2 items-center md:flex-row">
+                  <span class="text-sm font-bold">R$179,99</span>
+                  <button class="cursor-pointer bg-transparent border border-[#F2E205] px-4 py-2 transition-all duration-200 hover:bg-[#F2E205]/20">Assinar</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <div></div>
+          <div></div>
+        </div>
+      </section>
+
+      <!-- perguntas frequentes -->
+      <section id="questions" class="py-12 px-4 md-px-6 max-w-3xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center">Dúvidas na <span class="text-[#F2E205]">Superfície?</span></h2>
+
+        <div class="flex flex-col gap-6">
+          
+          <details class="group bg-white/5 border border-white/20 open:border-[#F2E205]/50 transition-all duration-300">
+            <summary class="flex items-center justify-between p-6 gap-4 cursor-pointer text-white font-medium group-hover:text-[#F2E205] transition-colors">
+              <span>Como funciona a segurança do ShellGuard?</span>
+              <span class="transform group-open:rotate-180 transition-transform duration-300 text-[#F2E205]"><i class='bx  bx-caret-big-down'></i></span>
+            </summary>
+            <p class="px-6 pb-6 text-gray-400 text-sm">
+              Utilizamos criptografia de ponta a ponta e firewalls biomiméticos que se adaptam aos padrões de ataque, aprendendo com cada tentativa de intrusão em tempo real.
+            </p>
+          </details>
+
+          <details class="group bg-white/5 border border-white/20 open:border-[#F2E205]/50 transition-all duration-300">
+            <summary class="flex items-center justify-between p-6 gap-4 cursor-pointer text-white font-medium group-hover:text-[#F2E205] transition-colors">
+              <span>Posso migrar do Plano Lagoa para o Oceano?</span>
+              <span class="transform group-open:rotate-180 transition-transform duration-300 text-[#F2E205]"><i class='bx  bx-caret-big-down'></i></span>
+            </summary>
+            <p class="px-6 pb-6 text-gray-400 text-sm">
+              Sim! A migração é instantânea e sem downtime. Seus dados são transferidos para os servidores dedicados automaticamente assim que o upgrade é confirmado.
+            </p>
+          </details>
+
+          <details class="group bg-white/5 border border-white/20 open:border-[#F2E205]/50 transition-all duration-300">
+            <summary class="flex items-center justify-between p-6 gap-4 cursor-pointer text-white font-medium group-hover:text-[#F2E205] transition-colors">
+              <span>O que acontece se eu exceder o limite de dados?</span>
+              <span class="transform group-open:rotate-180 transition-transform duration-300 text-[#F2E205]"><i class='bx  bx-caret-big-down'></i></span>
+            </summary>
+            <p class="px-6 pb-6 text-gray-400 text-sm">
+              Nós nunca interrompemos seu serviço. Você receberá um alerta de "Pressão Alta" e poderá optar por fazer um upgrade ou pagar uma pequena taxa pelo excedente.
+            </p>
+          </details>
+
+        </div>
+      </section>
+
+      
+  </body>
+</html>
